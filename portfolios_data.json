@@ -1,0 +1,168 @@
+{
+  "VP6474": [
+    {
+      "symbol": "CDSL",
+      "qty": 21,
+      "price": 1270
+    },
+    {
+      "symbol": "CUPID",
+      "qty": 51,
+      "price": 129
+    },
+    {
+      "symbol": "SUZLON",
+      "qty": 90,
+      "price": 61
+    },
+    {
+      "symbol": "GKWLIMITED",
+      "qty": 3,
+      "price": 3719.21
+    },
+    {
+      "symbol": "SIGACHI",
+      "qty": 373,
+      "price": 64.7
+    },
+    {
+      "symbol": "SWANCORP",
+      "qty": 37,
+      "price": 768.5
+    },
+    {
+      "symbol": "IREDA",
+      "qty": 101,
+      "price": 253.95
+    },
+    {
+      "symbol": "CONFIPET",
+      "qty": 263,
+      "price": 57
+    },
+    {
+      "symbol": "RBA",
+      "qty": 36,
+      "price": 162.5
+    },
+    {
+      "symbol": "PROTEAN",
+      "qty": 12,
+      "price": 1035
+    },
+    {
+      "symbol": "LXCHEM",
+      "qty": 40,
+      "price": 589
+    },
+    {
+      "symbol": "AZAD",
+      "qty": 69,
+      "price": 1153.48
+    },
+    {
+      "symbol": "ETERNAL",
+      "qty": 211,
+      "price": 178.01
+    },
+    {
+      "symbol": "TRIDENT",
+      "qty": 321,
+      "price": 33.05
+    },
+    {
+      "symbol": "HBLENGINE.BO",
+      "qty": 70,
+      "price": 412.57
+    },
+    {
+      "symbol": "ITC",
+      "qty": 49,
+      "price": 435
+    },
+    {
+      "symbol": "JIOFIN",
+      "qty": 411,
+      "price": 238.6
+    },
+    {
+      "symbol": "MENONBE",
+      "qty": 100,
+      "price": 151.7
+    },
+    {
+      "symbol": "PREMIERENE",
+      "qty": 50,
+      "price": 637
+    },
+    {
+      "symbol": "RVNL",
+      "qty": 21,
+      "price": 495
+    },
+    {
+      "symbol": "GOLDBEES",
+      "qty": 30,
+      "price": 85.11
+    },
+    {
+      "symbol": "SILVERBEES",
+      "qty": 21,
+      "price": 109
+    },
+    {
+      "symbol": "ELECTCAST",
+      "qty": 51,
+      "price": 100.25
+    },
+    {
+      "symbol": "MUNJALAU",
+      "qty": 151,
+      "price": 95.26
+    },
+    {
+      "symbol": "RUBICON",
+      "qty": 6,
+      "price": 485
+    }
+  ],
+  "VM5769": [
+    {
+      "symbol": "INDOSTAR",
+      "qty": 26,
+      "price": 572
+    },
+    {
+      "symbol": "HSCL",
+      "qty": 283,
+      "price": 148.26
+    },
+    {
+      "symbol": "FORCEMOT",
+      "qty": 18,
+      "price": 3282.09
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "qty": 38,
+      "price": 687.05
+    }
+  ],
+  "BHATIA": [
+    {
+      "symbol": "JUBLINGREA",
+      "qty": 6,
+      "price": 731
+    },
+    {
+      "symbol": "RBA",
+      "qty": 26,
+      "price": 162.3
+    },
+    {
+      "symbol": "ETERNAL",
+      "qty": 302,
+      "price": 139.53
+    }
+  ]
+}

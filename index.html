@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio Tracker — Compact GridView v3.1 Turbo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header-row">
+      <div class="left-controls">
+        <button id="refreshBtn" class="btn">🔄 Refresh Prices</button>
+        <button id="autoBtn" class="btn">▶️ Start Auto</button>
+        <button id="turboBtn" class="btn">⚡ Turbo: ON</button>
+        <button id="saveBtn" class="btn">💾 Save to File</button>
+        <button id="addBtn" class="btn primary">➕ Add Stock</button>
+        <span id="realtimeStatus" class="small" style="margin-left:10px">Idle</span>
+        <input id="fileLoadInput" type="file" accept=".json" style="display:none">
+      </div>
+      <div class="right-status">
+        <div class="small">Auto-refresh: <span id="autoState">OFF</span></div>
+        <div class="small">Last refresh: <span id="lastRefresh">-</span></div>
+      </div>
+    </div>
+
+    <div id="sections"></div>
+  </div>
+
+  <!-- Context menu -->
+  <div id="ctxMenu" class="ctx-menu" style="display:none;">
+    <div class="ctx-item" id="ctxRefresh">🔁 Refresh This Stock</div>
+    <div class="ctx-item" id="ctxDelete">🗑 Delete Stock</div>
+  </div>
+
+  <!-- Undo toast -->
+  <div id="toast" class="toast" style="display:none;"></div>
+
+  <!-- Add Stock Modal -->
+  <div id="modal" class="modal" style="display:none;">
+    <div class="modal-card">
+      <div class="modal-title">Add Stock</div>
+      <div class="modal-row">
+        <label>Portfolio</label>
+        <select id="modalPortfolio"></select>
+      </div>
+      <div class="modal-row">
+        <label>Symbol</label>
+        <input id="modalSymbol" placeholder="e.g. INFY or HBLENGINE.BO">
+      </div>
+      <div class="modal-row">
+        <label>Buy Qty</label>
+        <input id="modalQty" type="number" value="1">
+      </div>
+      <div class="modal-row">
+        <label>Buy Price</label>
+        <input id="modalPrice" type="number" step="any" value="0">
+      </div>
+      <div class="modal-actions">
+        <button id="modalCancel" class="btn">Cancel</button>
+        <button id="modalAdd" class="btn primary">Add</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+:root{
+  --bg:#f7fafc; --muted:#6b7280; --green:#16a34a; --green-soft:#e6f9ee;
+  --red:#ef4444; --red-soft:#feecec; --border:#e6eef3; --accent:#0ea5a4;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:#0f172a;font-size:13px}
+.container{max-width:1200px;margin:10px auto;padding:8px}
+.header-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}
+.left-controls{display:flex;gap:8px;align-items:center}
+.right-status{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.btn{padding:6px 8px;border-radius:6px;border:1px solid #d1d5db;background:white;cursor:pointer;font-size:13px}
+.btn.primary{background:var(--accent);color:#fff;border:none}
+.small{font-size:12px;color:var(--muted)}
+.status-bar{margin-bottom:8px;font-size:13px;color:var(--muted)}
+.status-bar #realtimeStatus{font-weight:700;color:#111}
+.portfolio-section{background:#fff;border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:10px}
+.portfolio-top{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border-bottom:1px solid var(--border);background:#fbfdff;cursor:pointer}
+.portfolio-title{font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px}
+.caret{transition:transform .25s ease}
+.caret.collapsed{transform:rotate(-90deg)}
+.summary-cards{display:flex;gap:8px;align-items:center}
+.sum-card{padding:6px 8px;border-radius:6px;background:#fff;border:1px solid var(--border);min-width:120px;text-align:center}
+.sum-card .label{font-size:12px;color:var(--muted)} .sum-card .val{font-weight:800;margin-top:4px}
+.table-wrap{overflow:auto;max-height:420px}
+.grid{width:100%;border-collapse:collapse;font-size:13px}
+.grid th, .grid td{border:1px solid var(--border);padding:6px 6px;text-align:right;white-space:nowrap}
+.grid th{background:#f3f6fb;font-weight:700;color:#374151;font-size:12px;padding:6px;position:sticky;top:0;z-index:3}
+.grid td.symbol, .grid th.symbol{text-align:left;min-width:120px;padding-left:8px}
+.grid td.smalltext{font-size:12px;padding:4px 6px}
+.loading-row{opacity:0.8}
+@keyframes pulse {0%{box-shadow:0 0 0 0 rgba(10,132,255,0.06);}70%{box-shadow:0 0 0 10px rgba(10,132,255,0);}100%{box-shadow:0 0 0 0 rgba(10,132,255,0);}}
+.loading-row{animation:pulse 1.2s infinite;}
+.cell-positive{background:var(--green-soft);color:var(--green);font-weight:700}
+.cell-negative{background:var(--red-soft);color:var(--red);font-weight:700}
+@keyframes flashUp {0%{background:rgba(22,163,74,0.28);transform:translateY(-6px)scale(1.02);box-shadow:0 20px 50px rgba(22,163,74,0.10);}60%{background:rgba(22,163,74,0.12);transform:translateY(-3px)scale(1.01);}100%{background:transparent;transform:translateY(0)scale(1);box-shadow:none;}}
+@keyframes flashDown {0%{background:rgba(239,68,68,0.28);transform:translateY(6px)scale(1.02);box-shadow:0 20px 50px rgba(239,68,68,0.10);}60%{background:rgba(239,68,68,0.12);transform:translateY(3px)scale(1.01);}100%{background:transparent;transform:translateY(0)scale(1);box-shadow:none;}}
+.row-flash-up{animation:flashUp 1.2s ease forwards}
+.row-flash-down{animation:flashDown 1.2s ease forwards}
+.grid tfoot td{font-weight:700;background:#fafafa}
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(2,6,23,0.45);z-index:999}
+.modal-card{background:#fff;padding:14px;border-radius:8px;min-width:320px;box-shadow:0 12px 40px rgba(2,6,23,0.15)}
+.modal-title{font-weight:800;margin-bottom:8px}
+.modal-row{display:flex;flex-direction:column;margin-bottom:8px}
+.modal-row label{font-size:12px;color:var(--muted);margin-bottom:4px}
+.modal-row input, .modal-row select{padding:8px;border:1px solid var(--border);border-radius:6px}
+.ctx-menu{position:fixed;background:#fff;border:1px solid var(--border);box-shadow:0 8px 20px rgba(2,6,23,0.12);border-radius:6px;overflow:hidden;z-index:2000}
+.ctx-item{padding:8px 12px;cursor:pointer;white-space:nowrap}
+.ctx-item:hover{background:#f3f6fb}
+.toast{position:fixed;right:18px;bottom:18px;background:#111;color:#fff;padding:10px 14px;border-radius:8px;box-shadow:0 12px 30px rgba(2,6,23,0.18);z-index:4000;display:flex;gap:12px;align-items:center}
+.toast a{color:#fff;text-decoration:underline;cursor:pointer}
+@media (max-width:900px){ .summary-cards{flex-direction:column;align-items:flex-start} }
